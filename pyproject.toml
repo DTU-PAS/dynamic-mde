@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dynamic-mde"
+version = "0.1.0"
+description = "Geometry-Aware Token Reduction for Zero-Shot Monocular Depth Estimation"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "Jakub Gregorek" },
+    { name = "Paraskevas Pegios" },
+    { name = "Balázs Dárius Szakter" },
+    { name = "Fabio Montello" },
+    { name = "Theodora Kontogianni" },
+    { name = "Lazaros Nalpantidis" },
+]
+dependencies = [
+    "torch",
+    "torchvision",
+    "numpy",
+    "pillow",
+    "huggingface_hub",
+    "safetensors",
+    "moge @ git+https://github.com/microsoft/MoGe.git",
+]
+
+[project.urls]
+Repository = "https://github.com/DTU-PAS/dynamic-mde"
+
+[tool.setuptools.packages.find]
+where = ["src"]
